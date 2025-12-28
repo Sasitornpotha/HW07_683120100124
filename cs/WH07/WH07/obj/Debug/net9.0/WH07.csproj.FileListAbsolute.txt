@@ -1,0 +1,14 @@
+C:\Ck\Sasitorn_OOP\Homework\HW07_683120100124\cs\WH07\WH07\obj\Debug\net9.0\WH07.GeneratedMSBuildEditorConfig.editorconfig
+C:\Ck\Sasitorn_OOP\Homework\HW07_683120100124\cs\WH07\WH07\obj\Debug\net9.0\WH07.AssemblyInfoInputs.cache
+C:\Ck\Sasitorn_OOP\Homework\HW07_683120100124\cs\WH07\WH07\obj\Debug\net9.0\WH07.AssemblyInfo.cs
+C:\Ck\Sasitorn_OOP\Homework\HW07_683120100124\cs\WH07\WH07\obj\Debug\net9.0\WH07.csproj.CoreCompileInputs.cache
+C:\Ck\Sasitorn_OOP\Homework\HW07_683120100124\cs\WH07\WH07\bin\Debug\net9.0\WH07.exe
+C:\Ck\Sasitorn_OOP\Homework\HW07_683120100124\cs\WH07\WH07\bin\Debug\net9.0\WH07.deps.json
+C:\Ck\Sasitorn_OOP\Homework\HW07_683120100124\cs\WH07\WH07\bin\Debug\net9.0\WH07.runtimeconfig.json
+C:\Ck\Sasitorn_OOP\Homework\HW07_683120100124\cs\WH07\WH07\bin\Debug\net9.0\WH07.dll
+C:\Ck\Sasitorn_OOP\Homework\HW07_683120100124\cs\WH07\WH07\bin\Debug\net9.0\WH07.pdb
+C:\Ck\Sasitorn_OOP\Homework\HW07_683120100124\cs\WH07\WH07\obj\Debug\net9.0\WH07.dll
+C:\Ck\Sasitorn_OOP\Homework\HW07_683120100124\cs\WH07\WH07\obj\Debug\net9.0\refint\WH07.dll
+C:\Ck\Sasitorn_OOP\Homework\HW07_683120100124\cs\WH07\WH07\obj\Debug\net9.0\WH07.pdb
+C:\Ck\Sasitorn_OOP\Homework\HW07_683120100124\cs\WH07\WH07\obj\Debug\net9.0\WH07.genruntimeconfig.cache
+C:\Ck\Sasitorn_OOP\Homework\HW07_683120100124\cs\WH07\WH07\obj\Debug\net9.0\ref\WH07.dll
